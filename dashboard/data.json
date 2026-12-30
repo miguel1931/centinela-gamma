@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "processing_timestamp": "2026-12-29T22:56:56.785330",
+    "processing_timestamp": "2026-12-30T04:09:13.832810",
     "original_file_size_mb": 0.005272865295410156,
     "original_tweets_count": 0,
     "processing_version": "1.0",
@@ -18,14 +18,14 @@
     "total_likes": 0,
     "avg_engagement": 0.0,
     "extraction_info": {
-      "timestamp": "2026-12-29T22:56:56.723958",
+      "timestamp": "2026-12-30T04:09:13.781948",
       "total_tweets": 0,
       "budget_used": 0.0,
       "budget_allocated": 2.0,
       "requests_made": 0,
       "max_requests": 2000,
       "cost_per_tweet": 1e-06,
-      "extraction_duration": "0:00:01.881129",
+      "extraction_duration": "0:00:01.462393",
       "tweets_per_dollar": 0.0,
       "target_region": "Palestine/Israel"
     },
